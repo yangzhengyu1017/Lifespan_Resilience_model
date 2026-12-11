@@ -124,7 +124,7 @@ The scripts were developed and tested in **R (>= 4.0.0)**. Required R packages i
 
 - **`A7_1_CSGC_resilience_model_depression_trajectory.R`**
   - **Summary**: Retrains a 14-feature UKB PLSR resilience model (excluding CTQ items) and validates longitudinal depression and anxiety buffering in the CSGC (PKU) cohort.
-  - **Details**: Applies within-cohort standardized predictions to stratify trauma-exposed youth into High-Resilience Trauma (top 30%) and Low-Resilience Trauma (bottom 30%) groups alongside Non-Trauma Healthy Controls, fits longitudinal LMMs (`PHQ-9`, `GAD-7`) adjusting for baseline symptoms with random participant intercepts, and exports pairwise EMM/slope contrasts and trajectory plots.
+  - **Details**: Applies within-cohort standardized predictions to stratify trauma-exposed youth into High-Resilience Trauma (top 30%) and Low-Resilience Trauma (bottom 30%) groups alongside Non-Trauma Healthy Controls, fits longitudinal LMMs (`PHQ-9`) adjusting for baseline symptoms with random participant intercepts, and exports pairwise EMM/slope contrasts and trajectory plots.
 
 ### Phase A8: Cross-Cohort Validation, Moderation & Cognitive Correlates in ZIB
 
